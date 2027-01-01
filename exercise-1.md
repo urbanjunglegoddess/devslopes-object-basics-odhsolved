@@ -31,5 +31,5 @@ Now that you understand how to write objects and access their properties using d
    - [x] `cuisines` (returns the array of cuisines)
    - [x] `favorited` (returns the boolean)
    - [x] `name` (returns the string name)
-   - [ ] `nickName` (does not exist, should print string)
-   - [ ] `state` (does not exist, should print string)
+   - [x] `nickName` (does not exist, should print string)
+   - [x] `state` (does not exist, should print string)

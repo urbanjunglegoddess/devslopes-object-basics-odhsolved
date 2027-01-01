@@ -27,3 +27,19 @@ const papaJohns = {
 // DO NOT EDIT THE ABOVE OBJECT // 
 
 // YOUR WORK GOES HERE // 
+
+//Look over the provided `restaurant` object. Identify its keys and verify which data type is stored for each value.
+
+// Find the data type of each key in the `papaJohns`
+for (let key in papaJohns) {
+    console.log(`This is the key:${key} and this is the key type: ${typeof key}`);
+}
+ // Find the data type of each value in the `papaJohns`
+for (let key in papaJohns) {
+    console.log(`${key}: ${typeof Object.values(papaJohns)}`);
+}
+
+//`grabCategories`, that accepts an object and returns an array of all the keys it contains.ß
+function grabCategories(obj) {
+  return Object.keys(obj);
+}
